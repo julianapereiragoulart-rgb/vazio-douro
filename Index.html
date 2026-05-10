@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vazio d'Ouro | Artesanal Premium</title>
+    <style>
+        body { font-family: 'Georgia', serif; margin: 0; background-color: #0c0c0c; color: #d4af37; text-align: center; }
+        header { padding: 40px 20px; border-bottom: 2px solid #d4af37; background: #111; }
+        .logo { font-size: 3.5em; font-weight: bold; margin-bottom: 5px; }
+        h1 { font-size: 1.8em; letter-spacing: 4px; text-transform: uppercase; margin: 0; }
+        
+        .banner { width: 100%; max-height: 400px; object-fit: cover; margin: 20px 0; border-bottom: 1px solid #333; }
+        
+        .produto-container { padding: 20px; }
+        .card { background: #1a1a1a; border: 1px solid #333; border-radius: 15px; padding: 20px; margin: 0 auto; max-width: 350px; }
+        .preco { font-size: 1.5em; color: #fff; margin: 15px 0; }
+        
+        .btn-comprar { 
+            background: #d4af37; color: #000; border: none; padding: 15px 30px; 
+            border-radius: 50px; font-weight: bold; width: 100%; font-size: 1.1em; cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">VO</div>
+    <h1>Vazio d'Ouro</h1>
+    <p style="color:#888; font-size: 0.8em; letter-spacing: 2px;">O VÍCIO QUE DERRETE NA BOCA</p>
+</header>
+
+<img src="LINK_DA_SUA_IMAGEM_COMERCIAL" alt="Bolachas Vazio d'Ouro" class="banner">
+
+<div class="produto-container">
+    <div class="card">
+        <h2>Tradizionale Bianca</h2>
+        <p>Bolachas de maizena artesanais com toque de garfo e sabor de memória.</p>
+        <p class="preco">R$ 24,90</p>
+        <button class="btn-comprar" onclick="enviarPedido()">PEDIR AGORA</button>
+    </div>
+</div>
+
+<script>
+    function enviarPedido() {
+        const fone = "5517981456671"; // COLOQUE SEU NÚMERO COM DDD AQUI
+        const texto = encodeURIComponent("Olá! Vi o site Vazio d'Ouro e quero encomendar a Tradizionale Bianca.");
+        window.open(`https://wa.me{fone}?text=${texto}`);
+    }
+</script>
+
+</body>
+</html>
